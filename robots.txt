@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wagyunote.github.io/squab-website/sitemap.xml
